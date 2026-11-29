@@ -1,7 +1,7 @@
 # Driver E.Y.E. portable — Mad Catz S.T.R.I.K.E.5 (0738:1108)
-Packet créée avec assistance de l'ia et du skill reverse engineer anything: https://github.com/morluto/rea
+Packet créé avec assistance de l'ia et du skill reverse engineer anything: https://github.com/morluto/rea
 
-Paquet autonome pour reproduire les 9 fonctions du module OLED sur une autre
+Paquet autonome inspiré par le driver officiel de 2017 windows 10 pour reproduire les 9 fonctions du module OLED sur une autre
 machine Linux. Le binaire est compilé en C, sans dépendance Python/Pillow/libusb.
 
 ## Installation
@@ -62,3 +62,5 @@ Le `OK` du lanceur passe au vert 1 s après un lancement.
 Le clavier **ne peut pas exécuter ce code lui-même** : l'OLED est un framebuffer
 RAM alimenté par l'hôte, et les actions audio/lanceur sont calculées côté PC.
 Ce paquet rend le driver **portable**, pas le clavier autonome plug & play.
+
+testé avec succès sur Ubuntu 26.04
