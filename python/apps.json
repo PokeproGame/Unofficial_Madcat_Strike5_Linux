@@ -1,0 +1,9 @@
+[
+  {"name": "Lutris", "cmd": "lutris", "icon": "lutris"},
+  {"name": "Brave", "cmd": "brave", "icon": "brave"},
+  {"name": "Discord", "cmd": "discord", "icon": "discord"},
+  {"name": "Thunderbird", "cmd": "thunderbird", "icon": "thunderbird"},
+  {"name": "Terminal", "cmd": "konsole", "icon": "terminal"},
+  {"name": "Gemini", "cmd": "gemini-desktop", "icon": "gemini"},
+  {"name": "Goose", "cmd": "goose", "icon": "goose"}
+]

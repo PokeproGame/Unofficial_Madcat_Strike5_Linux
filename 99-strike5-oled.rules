@@ -1,0 +1,9 @@
+# Accès au module E.Y.E. du Mad Catz S.T.R.I.K.E.5 (0738:1108).
+# — uaccess : session active au seat (console).
+# — plugdev : session xrdp / hors-seat (cas observé).
+
+# Écran OLED : interface 2 (classe constructeur, bulk 0x04).
+SUBSYSTEM=="usb", ATTR{idVendor}=="0738", ATTR{idProduct}=="1108", TAG+="uaccess", GROUP="plugdev", MODE="0660"
+
+# Boutons du module E.Y.E. : noeuds hidraw issus de if1 (report ID 2).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0738", ATTRS{idProduct}=="1108", TAG+="uaccess", GROUP="plugdev", MODE="0660"

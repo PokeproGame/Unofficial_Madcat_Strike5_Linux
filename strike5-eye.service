@@ -1,0 +1,16 @@
+[Unit]
+Description=Module E.Y.E. (binaire C) - 9 fonctions OLED du Mad Catz S.T.R.I.K.E.5
+
+[Service]
+Type=simple
+# Ajuster DISPLAY selon la session graphique (xrdp :10 par défaut).
+Environment=DISPLAY=:10
+Environment=XAUTHORITY=%h/.Xauthority
+ExecStart=%h/.local/bin/strike5-eye
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
