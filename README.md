@@ -2,7 +2,7 @@
 Packet créé avec assistance de l'ia et du skill reverse engineer anything: https://github.com/morluto/rea
 
 Paquet autonome inspiré par le driver officiel de 2017 windows 10 pour reproduire les 9 fonctions du module OLED sur une autre
-machine Linux. Le binaire est compilé en C, sans dépendance Python/Pillow/libusb.
+machine Linux. Le binaire est compilé en C.
 
 ## Installation
 
